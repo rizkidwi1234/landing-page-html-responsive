@@ -1,0 +1,179 @@
+
+body { /* untuk semua yang ada di dalam body */
+    margin: 0; /*menghapus jarak default body */
+    font-family: 'Courier New', Courier, monospace; 
+    line-height: 1.6; /*jarak antar baris*/
+}
+
+h1, h2 { /*tag h1 dan h2*/
+    text-align: center; /* teks jadi ditengh*/
+    color: green; /* warna teks*/
+}
+
+.navbar { /* class navbar */
+    display: flex; /* berbaris sejajar */
+    justify-content: space-between; /*memberikan jarak antar logo dan menu */
+    align-items: center; /* membuat elemen jadi ditenagh */
+    background-color: green; /* warna bakground */
+    padding: 0.5em 1em; /* atas bawah 0.5 kiri kanan 1 */
+}
+
+.menu { 
+    list-style: none; /* menghilsngkn simbol pada list menu */
+    display: flex; /* menjadikan baris horizontal */
+    gap: 1em; /* jarak antar elemen */
+    padding: 0; /* menghapus padding default */
+    margin: 0; /* menghapus margin default */
+}
+
+.menu li a {
+    text-decoration: none; /* hapus garis bawah link */
+    color: white; /* warna teks */
+    padding: 1em; /* ruanng area klik */
+    font-weight: bold; /* teks tebal */
+}
+
+.menu li a:hover { /* pas di arah cursor */
+    background-color: rgb(10, 103, 10); /* warna bg cursor */
+    transition: background-color 0.3s ease; /* transisi pas cursor datang */
+}
+
+.logo {
+    width: 50px; /* lebar logo */
+    height: auto; /* tinggi sesuai dengan menu */
+    border-radius: 50%; /* jadi nulat */
+}
+
+/* Tabel */
+table, .teman  {
+    margin: 2em auto; /* jadi ditengah jarak 2em */
+    border-collapse: collapse; /* menghapus garis ganda */
+    width: 60%; /* lebar tabel dari lebar halaman */
+}
+
+
+
+th, td, .teman td {
+    padding: 10px; /* ruang setiap kolom */
+    text-align: left; /* posisi teks kiri */
+}
+
+
+/* Tabel teman */
+
+.teman, .teman th, .teman td {
+    border: 1px solid green; /* memberikan garis tebal 1px warna hijau */
+}
+
+.teman th {
+    background-color: green; /* header bg tabel */
+    color: white; /* warna teks */
+    text-align: center; /* posisi teks */
+    padding: 10px; /* ruang header */
+}
+
+.galeri {
+    display: flex; /* tersusun horizontal */
+    justify-content: center; /* foto berjejer tanpa menyebar terlalu jauh */
+    gap: 1em; /* Jarak antar foto */
+    margin-top: 1em; /* jarak ke atas */
+    flex-wrap: wrap; /* Membuat foto bisa membungkus saat layar kecil */
+}
+
+.foto {
+    height: 17%; /*  tinggi */
+    width: 17%; /* Lebar */
+    max-height: 300px; /* Batas maksimum tinggi foto */
+    border-radius: 8px; /* Sudut foto melengkung */
+    transition: transform 0.3s ease; /* Efek zoom saat hover */
+   }
+
+
+/* Efek Hover */
+.foto:hover {
+    transform: scale(1.1); /* Zoom sedikit saat hover */
+}
+
+
+.kritik-form {
+    max-width: 600px; /* membatasi lebar form */
+    margin: 0   auto 20px; /* mempusatkan form horizontal 20px margin bawah */
+
+}
+.kritik-form label {
+    display: block; /* agar label sejajar dengan input */
+    margin-bottom: 8px; /* jarak dibawah label*/
+    font-weight: bold; /* teks tebal */
+}
+
+.kritik-form input, .kritik-form textarea {
+    width: 100%; /* lebar seluruh form */
+    padding: 20px; /* ruang input */
+    margin-bottom: 12px; /* jarak antar input */
+    border: 1px solid #ccc; /* garis pada inputan */
+    border-radius: 4px; /* lekukan input */
+}
+
+.kritik-form button {
+    padding: 10px 20px; /* ukuran tombol */
+    background-color: green; /*warna tombol*/
+    color: white; /* warna teks*/
+    border: none; /*hapus garis pembatas tombol default*/
+    border-radius: 4px; /* lekukan*/
+    cursor: pointer; /*cursor klik */
+}
+
+.kritik-form button:hover {
+    background-color: rgb(13, 206, 13); /* warna pas kursor*/
+}
+
+footer {
+    background-color: green; /* warna footer*/
+    color: #fff; /*warna teks*/
+    padding: 20px 0; /* ruang 20 atas bawah 0 kanan kiri */
+    font-size: 14px; /* ukuran huruf*/
+    text-align: center; /* posisi teks*/
+    margin: 0; /*menghapus jarak default*/
+}
+
+/*responsiv*/
+@media (max-width: 768px) { /*ukuran layar*/
+    .menu {
+        flex-direction: column; /* menu nav kebawah vertikal */
+        gap: 0.5em; /* jarak antar lemen*/
+    }
+
+    .logo {
+        width: 100px; /* Ukuran diperbesar */
+    }
+
+    table {
+        width: 90%; /* mengatur lebar*/
+    }
+    .galeri {
+        justify-content: space-between; /* Foto terdistribusi secara merata. */
+        gap: 1em; /* jarak antar poto*/
+    }
+    .foto {
+        width: 48%; /* Lebar foto diatur agar menjadi dua kolom. */
+    }
+
+
+    .kritik-form {
+        padding: 15px; /*perkecil ukuran*/
+    }
+
+    .kritik-form input, .kritik-form textarea {
+        padding: 8px; /* perkecil inputan*/
+    }
+  
+    .kritik-form button {
+        width: 100%; /*tombol memenuhi lebar layar*/
+    }
+
+    footer {
+        padding: 15px 0; /*mengurangi ukuran footer*/
+    }
+}
+
+                                    /* salam berebets*/
